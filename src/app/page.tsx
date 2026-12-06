@@ -20,7 +20,7 @@ export default function Home() {
           <div className="space-y-[clamp(2rem,5vw,3.5rem)]">
             <ScrollReveal delay={80}>
               <p className="content-copy font-title font-semibold text-[var(--color-ink)]">
-                Today I&rsquo;m SVP of Product at{' '}
+                Today I&rsquo;m Chief Product Officer at{' '}
                 <a
                   href="https://fluentcommerce.com/"
                   target="_blank"
